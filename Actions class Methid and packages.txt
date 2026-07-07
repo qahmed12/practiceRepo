@@ -1,0 +1,21 @@
+package com.example;
+
+import java.util.Iterator;
+import java.util.List;
+import java.util.Set;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+import org.openqa.selenium.interactions.Actions;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+Hover (moveToElement())
+Right click (contextClick())
+Double click (doubleClick())
+Drag and drop (dragAndDrop())
+Click and hold (clickAndHold())
